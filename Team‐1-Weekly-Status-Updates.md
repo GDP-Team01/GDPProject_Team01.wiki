@@ -8,4 +8,4 @@
 
 | Sahithi Yamasani | Rajesh Arigela | Amit | Rahan | Sreeja | Varshini | Vamsi |
 | --- | --- | --- | --- | --- | --- | --- |
-| Basketball | Created the GitHub repo and added all team Members. Analyzing the reporting, and analytics module. | Amit status  | Rahan status  | Sreeja status  | Varshini status  | Vamsi status  |
+| Analyzing Inventory Management module centralized database and food tracking | Created the GitHub repo and added all team Members. Analyzing the reporting, and analytics module. | Amit status  | Rahan status  | Sreeja status  | Varshini status  | Vamsi status  |
