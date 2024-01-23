@@ -4,6 +4,6 @@
 
 ## Status Report of Jan 22
 
-| Sahithi Yamasani | Rajesh Arigela | Amit | Sahithi | Rajesh | Amit | Amit |
+| Sahithi Yamasani | Rajesh Arigela | Amit | Rahan | Sreeja | Varshini | Vamsi |
 | --- | --- | --- | --- | --- | --- | --- |
-| Basketball | I suggest it for agility and competitive enjoyment | 8 |
+| Basketball | Created the GitHub repo and added all team Members. Analyzing the reporting, and analytics module. | Amit status  | Rahan status  | Sreeja status  | Varshini status  | Vamsi status  |
