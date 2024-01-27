@@ -51,7 +51,8 @@
 
  **4  Specific answers given (and who gave them)**
 
-     - In this discussion, for the numerous queries asked about the project implementation during the client meeting, were answered by Prof. Mark Chai 
+     - In this discussion, for the numerous queries asked about the project implementation during the client meeting,
+       were answered by Prof. Mark Chai 
        who is our client for this project.
     - Questions answered by our client in first meeting were
       - Who are your typical clients and what are their needs?
@@ -65,7 +66,8 @@
 
       - For the next client meeting, we will discuss about detailed problem statement definition.
       - Initial project plan: Outline the scope, key features, timeline, and budget for the project.
-      - User personas and needs analysis: Show how we understand the different users (recipients, staff, volunteers) and their specific needs.  
+      - User personas and needs analysis: Show how we understand the different users 
+        (recipients, staff, volunteers) and their specific needs.  
 
  **6 When is the next meeting (no more than two weeks away)** 
 
