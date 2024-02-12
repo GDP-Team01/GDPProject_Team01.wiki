@@ -25,3 +25,12 @@
 * Unauthorized users **MUST NOT** access or attempt to alter the centralized database.
 * Users **MUST NOT** be able to delete predefined system-wide categories to prevent unintentional data loss or inconsistency in categorization.
 * Users **MUST NOT** have the capability to override or suppress critical alerts without proper authorization.
+
+### **Volunteer Management:**
+
+* Volunteers **MUST** register on the platform using a registration form with fields for username, password, email address, and organization details.
+* Users **MUST NOT** have the ability to delete volunteer profiles without appropriate administrative permissions to prevent data loss.
+* The system **MUST NOT** store volunteer passwords in plain text.
+* Volunteers **MUST** have access to a volunteer entry form that includes fields for availability, skills. 
+* Upon successful volunteer entry, the system SHALL automatically schedule for events like recruiting, assigning and tracking volunteer activities.
+* Volunteers **MUST NOT** have the ability to tamper with the content or format of automatically generated volunteer entry forms.
