@@ -34,3 +34,12 @@
 * Volunteers **MUST** have access to a volunteer entry form that includes fields for availability, skills. 
 * Upon successful volunteer entry, the system SHALL automatically schedule for events like recruiting, assigning and tracking volunteer activities.
 * Volunteers **MUST NOT** have the ability to tamper with the content or format of automatically generated volunteer entry forms.
+
+### **Analytics and Announcing:**
+
+* The graph generated MUST provide comprehensive dashboards displaying trends and insights across donations, distributions, inventory, and nutritional value of food items.
+* The data MUST enable filtering and drill-down capabilities to analyze data by category, timeframe, donor, and recipient demographics.
+* The dashboard SHALL integrate data visualization tools for a clear and impactful presentation of analytics.
+* The data visualization SHALL allow exporting data for further analysis in external tools.
+* The charts MUST NOT allow for the personalization of data, graphs with user names, and other relevant information.
+
