@@ -21,7 +21,7 @@ A robust inventory management system is essential for tracking and managing the 
 This aspect focuses on maintaining strong relationships with donors. The system includes tools for donor communication, acknowledgment of contributions, and tracking donor preferences. It should provide insights into donor history, allowing the food bank to express gratitude and keep donors informed about the impact of their contributions.
 
 - **Volunteer Coordination**:
-Volunteer coordination involves features for managing volunteers effectively. This includes volunteer registration, task assignment based on skills and availability, communication tools, and a system for tracking volunteer contributions. The goal is to ensure that volunteers are efficiently utilized and motivated in supporting the food bank's activities.
+Volunteer coordination involves features for managing volunteers effectively. This includes volunteer registration, task assignments based on skills and availability, communication tools, and a system for tracking volunteer contributions. The goal is to ensure that volunteers are efficiently utilized and motivated in supporting the food bank's activities.
 
 - **Reporting and Analytics**:
 Reporting and analytics functionalities are crucial for gaining insights into the food bank's performance. The system should generate comprehensive reports on various aspects, such as food distribution metrics, donor engagement, volunteer effectiveness, and overall system efficiency. Analytics tools enable data-driven decision-making, helping the food bank continually improve its operations.
