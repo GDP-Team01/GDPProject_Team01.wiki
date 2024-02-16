@@ -1,0 +1,4 @@
+For Food Bank Management System, Non-functional Requirements act as the invisible guidelines that make sure everything runs well. These are a few crucial Non-functional Requirements:
+| ![9733233](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/c8162efe-80e5-4f5f-9613-c1212a325452) | Performance | The system must deliver responsiveness and handle increasing user volume effectively: Responsiveness: Under normal network conditions, user actions should trigger responses within 3 seconds. Report generation: Batch operations like reports should complete within 10 minutes. Scalability: Performance should remain stable even with a 20% increase in concurrent users.|
+| --- | --- | --- |
+|
