@@ -47,3 +47,52 @@ This system prioritizes robust security measures to protect sensitive data and u
 * Role-based access control grants appropriate user privileges, minimizing the risk of misuse.
 * Regular security assessments strengthen the system's defenses against emerging threats.
 * These requirements ensure a secure environment for managing sensitive data and user accounts, fostering trust and compliance with data protection regulations.
+
+![4729423](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/d961f3ee-0672-4523-89e4-540675154db1)
+
+## Accuracy, Traceability, and Accountability of data
+
+This system prioritizes the accuracy, traceability, and accountability of data:
+
+* **Data integrity checks**: Regular checks are required to identify and prevent data corruption or loss.
+* **Version control**: Critical data changes should be tracked through version control, enabling rollbacks if necessary.
+* **Audit trails**: User actions and modifications to sensitive data must be documented in audit trails for accountability and analysis.
+
+#### Benefits:
+
+* Data integrity checks ensure reliable and trustworthy information for decision-making.
+* Version control allows for recovering from potential errors or reverting to previous data states.
+* Audit trails provide transparency and facilitate investigations into data modifications.
+* These requirements safeguard data accuracy and promote responsible data management, crucial for fostering trust and ensuring regulatory compliance.
+
+![1143972](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/d58d55c7-8de4-4191-8828-1fe2b38b854d)
+
+## User-friendly Experience
+
+* **Intuitive UI**: Design a clear and consistent interface with familiar patterns and terminology, minimizing learning curves.
+* **Accessibility**: Integrate features that cater to users with diverse needs and abilities, ensuring inclusivity.
+* **Training resources**: Provide readily available materials (guides, tutorials) to help users learn the system effectively and maximize its potential.
+
+#### Benefits:
+
+* An intuitive UI minimizes user frustration and promotes efficient system adoption.
+* Accessibility features broaden the system's reach and inclusivity, catering to all potential users.
+* Comprehensive training empowers users, enhances system utilization, and fosters self-sufficiency.
+* These requirements ensure a welcoming and empowering user experience, promoting engagement and maximizing the system's value for your food bank community.
+
+![12649626](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/87d73969-e287-45c3-9c81-11c77f85fc92)
+
+## Adaptability 
+
+This system prioritizes adaptability and efficient growth to handle increasing data and user demands:
+
+* **Scalable architecture**: The system should be designed with growth in mind, accommodating larger data volumes and user bases.
+* **Consistent performance**: Scaling shouldn't compromise performance, ensuring consistent response times and functionality under increased load.
+* **Scaling strategies**: Evaluate and implement horizontal (adding more servers) or vertical scaling (upgrading hardware) as needed to meet demands.
+
+#### Benefits:
+
+* Scalability empowers the system to grow alongside your food bank's needs, preventing performance bottlenecks or limitations.
+* Consistent performance ensures reliable and uninterrupted service for users, even during periods of growth.
+* Strategic scaling optimizes resource utilization and cost-effectiveness while meeting performance requirements.
+* These requirements guarantee a future-proof system that adapts to your food bank's evolving needs, ensuring operational efficiency and seamless user experience.
