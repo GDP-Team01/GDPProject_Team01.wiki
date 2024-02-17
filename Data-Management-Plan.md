@@ -43,6 +43,9 @@ Data transmission between clients and the server will be encrypted using secure 
 
 ##### 6.	Distribution Event Management:    Distribution Event Table records distribution events, including the date, location, and volunteer count.
 
+  
 
+
+[FoodBankManagementSystem.pdf](https://github.com/GDP-Team01/GDPProject_Team01/files/14317475/FoodBankManagementSystem.3.1.pdf)
 
 
