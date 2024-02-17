@@ -1,6 +1,6 @@
-# Data Management Plan (Iteration 1) for Food Bank Management System
+### Data Management Plan (Iteration 1) for Food Bank Management System
 
-### Summary of Data to Store:
+#### Summary of Data to Store:
 
 The Food Bank Management System aims to store comprehensive data to efficiently manage food distribution, donor information, volunteer records, and inventory tracking. The following fields will be included:
 
@@ -19,7 +19,7 @@ The Food Bank Management System aims to store comprehensive data to efficiently 
 
 
 
-## Initial Plans to Secure Data:
+#### Initial Plans to Secure Data:
 
 ##### A.       Access Restriction:
 Role-based access control will be implemented to ensure that only authorized personnel can access specific data.
@@ -29,7 +29,7 @@ Distribution records will be accessible only to authorized staff involved in dis
 Sensitive data such as donor contact information will be encrypted using industry-standard encryption algorithms to prevent unauthorized access.
 Data transmission between clients and the server will be encrypted using secure communication protocols (e.g., HTTPS) to ensure data integrity and confidentiality.
 
-## Mapping of Functional Requirements to Data Storage:
+#### Mapping of Functional Requirements to Data Storage:
 
 ##### 1.	User Management:   User Table stores essential user details such as name, contact details, and user type.
 
