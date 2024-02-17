@@ -14,3 +14,5 @@
 [Functional Requirements](https://github.com/gdpprojectteam1/GDPProject_Team01/wiki/Functional-Requirements)
 
 [Non-Functional Requirements](https://github.com/GDP-Team01/GDPProject_Team01/wiki/Non%E2%80%90Functional-Requirements)
+
+[Data Management Plan](https://github.com/GDP-Team01/GDPProject_Team01/wiki/Data-Management-Plan)
