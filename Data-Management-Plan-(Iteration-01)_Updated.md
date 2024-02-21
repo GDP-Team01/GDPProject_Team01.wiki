@@ -1,0 +1,48 @@
+## Data Management Plan (Iteration 1) for Food Bank Management System
+
+#### Summary of Data to Store:
+The Food Bank Management System aims to store comprehensive data to efficiently manage food distribution, donor information, volunteer records, and inventory tracking. The following fields will be included:
+
+**User**: User_ID primary key, Username, Password, Role, Email;
+
+**Administrator**: Admin_ID primary key, FOREIGN KEY (User_ID) REFERENCES User (User_ID));
+
+**Donor**: Donor_ID int primary key, FOREIGN KEY (User_ID) REFERENCES User (User_ID));
+
+**Recipient**: Recipient_ID int primary key, FOREIGN KEY (User_ID) REFERENCES User (User_ID));
+
+**Volunteer**: Volunteer_ID int primary key, FOREIGN KEY (User_ID) REFERENCES User (User_ID));
+
+**Inventory**: Item_ID int primary key, Donor_id, Item_name, Qunatity, Expiration_date, Allergen_Info 
+
+**Order**: Order_ID int primary key, Order_date, FOREIGN KEY (Recipient_ID) REFERENCES Recipient (Recipient_ID)
+
+**Distribution**: Distribution_ID int primary key, Distribution_date, FOREIGN KEY (Recipient_ID) REFERENCES Recipient (Recipient_ID), FOREIGN KEY (Donor_ID) REFERENCES Donor (Donor_ID)
+
+**Donation**: Donation_ID int primary key, FOREIGN KEY (Donor_ID) REFERENCES Donor (Donor_ID), Donation_date, Quantity, Item_name, Expiration_date 
+
+**Notification**: Notification_ID int primary key, Notification_date, Notification_type, Notification_content, FOREIGN KEY (User_ID) REFERENCES User (User_ID));
+
+
+![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/393416e7-2648-40a4-8e45-fb416d626ca7)
+
+#### Initial Plans to Secure Data:
+
+####  A. Access Restriction:
+
+Role-based access control will be implemented to ensure that only authorized personnel can access specific data. Donor and volunteer data will be restricted to authorized administrators. Distribution records will be accessible only to authorized staff involved in distribution management.
+
+####  B. Encryption:
+
+Sensitive data such as donor contact information will be encrypted using industry-standard encryption algorithms to prevent unauthorized access. Data transmission between clients and the server will be encrypted using secure communication protocols (e.g., HTTPS) to ensure data integrity and confidentiality.
+
+####  Mapping of Functional Requirements to Data Storage:
+
+1. User Management: User Table stores essential user details such as name, contact details, and user type.
+2. Donation Management: Donation Table records donation transactions, including the donor (via User ID), date, quantity, type, and expiration date.
+3. Food Item Management: Food Item Table contains detailed information about food items, including name, category, allergen information, and nutritional information.
+4. Inventory Management: Inventory Table tracks the inventory of food items, including quantity and location, linked to Food Item via Food Item ID.
+5. Recipient Management: Recipient Table stores recipient information, including eligibility status and family size, linked to User via User ID.
+6. Distribution Event Management: Distribution Event Table records distribution events, including the date, location, and volunteer count.
+
+[FoodBankManagementSystem.pdf](https://github.com/GDP-Team01/GDPProject_Team01/files/14317475/FoodBankManagementSystem.3.1.pdf)
