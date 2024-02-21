@@ -30,19 +30,18 @@ The Food Bank Management System aims to store comprehensive data to efficiently 
 
 ####  A. Access Restriction:
 
-Role-based access control will be implemented to ensure that only authorized personnel can access specific data. Donor and volunteer data will be restricted to authorized administrators. Distribution records will be accessible only to authorized staff involved in distribution management.
+Role-based access control will be implemented to ensure that only authorized personnel can access specific data. Access to donor and volunteer data will be limited to authorized administrators. Distribution records will be accessible only to authorized staff involved in distribution management.
 
 ####  B. Encryption:
 
-Sensitive data such as donor contact information will be encrypted using industry-standard encryption algorithms to prevent unauthorized access. Data transmission between clients and the server will be encrypted using secure communication protocols (e.g., HTTPS) to ensure data integrity and confidentiality.
+To prevent unwanted access, industry-standard encryption techniques will be used to encrypt sensitive data, including donor contact information. To guarantee data integrity and secrecy, encryption will be used during data transmission between clients and the server via secure communication protocols (such as HTTPS).
 
 ####  Mapping of Functional Requirements to Data Storage:
 
-1. User Management: User Table stores essential user details such as name, contact details, and user type.
+1. User Management: User Table stores information like name, contact information, and user type.
 2. Donation Management: Donation Table records donation transactions, including the donor (via User ID), date, quantity, type, and expiration date.
 3. Food Item Management: Food Item Table contains detailed information about food items, including name, category, allergen information, and nutritional information.
 4. Inventory Management: Inventory Table tracks the inventory of food items, including quantity and location, linked to Food Item via Food Item ID.
 5. Recipient Management: Recipient Table stores recipient information, including eligibility status and family size, linked to User via User ID.
-6. Distribution Event Management: Distribution Event Table records distribution events, including the date, location, and volunteer count.
-
+6. Distribution Event Management: Distribution Events are tracked in the Distribution Event Table along with the date, location, and number of volunteers.
 [FoodBankManagementSystem.pdf](https://github.com/GDP-Team01/GDPProject_Team01/files/14317475/FoodBankManagementSystem.3.1.pdf)
