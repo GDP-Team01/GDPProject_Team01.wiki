@@ -1,6 +1,6 @@
 # Client Meeting - 2 on February 923 2024
 
-** 1 Who was present? **
+**1 Who was present?**
 
        - Rahan Ahmed Mohammed (s564168)
        - Amit Harish Doddamani (s562607)
@@ -10,7 +10,7 @@
        - Rajesh Arigela (S564145)
        - Sai Vamshi Krishna Gajji (S563051)
 
-** Meeting agenda ** 
+**Meeting agenda** 
 
        - Brief discussion about the ER diagrams.
        - Verification of flow of project through ER diagrams.
@@ -18,7 +18,7 @@
        - A short discussion update about the progress done in building Web application.
        - Technologies used in web application.
 
-** Specific questions asked (and who asked them) **
+**Specific questions asked (and who asked them)**
 
 a) Rahan Ahmed Mohammed:
 - Do you have any specific questions or concerns about the ER diagrams?
@@ -45,7 +45,7 @@ g) Sai Vamshi Krishna Gajji:
 - Are you satisfied with the current development progress?
 - Are you happy with the overall direction of the web application development?
 
-** Specific answers given (and who gave them) **
+**Specific answers given (and who gave them)**
        - In this discussion, for the numerous queries asked about the ER diagrams and the project flow during the client meeting, were answered by Prof. Mark Chai who is our client for this project.
 
 Questions answered by our client in second meeting were:
@@ -82,11 +82,11 @@ Client was satisfied with the UI part that was developed for registration, login
 - Are you satisfied with the current development progress?
 Yes, client was satisfied with current development progress that was done and with the documentation part as well.
 
-** Action items: what have you decided you will show the client in your next meeting **
+**Action items: what have you decided you will show the client in your next meeting**
 
 For the next client meeting, we will discuss about implementation of project scope and the UI design part.
 - After definition and creation of database entities and relationships, further course of action is handling of the user cases for the food bank management system.
 - UI part consisting of further features and the after login page of the food bank management system.  
 
-** When is the next meeting (no more than two weeks away) **
+**When is the next meeting (no more than two weeks away)**
       - Next client meeting is scheduled on 03/04/2024
