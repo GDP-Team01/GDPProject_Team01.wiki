@@ -1,4 +1,4 @@
-# Client Meeting - 2 on February 923 2024
+# Client Meeting - 2 on February 23, 2024
 
 **1 Who was present?**
 
