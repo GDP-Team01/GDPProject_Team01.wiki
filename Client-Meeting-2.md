@@ -89,4 +89,4 @@
        UI part consisting of further features and the after login page of the food bank management system.  
 
 **6 When is the next meeting (no more than two weeks away)**
-      - Next client meeting is scheduled on 03/04/2024
+       - Next client meeting is scheduled on 03/04/2024
