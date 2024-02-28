@@ -45,6 +45,7 @@ To prevent unwanted access, industry-standard encryption techniques will be used
 4. Inventory Management: Inventory Table tracks the inventory of food items, including quantity and location, linked to Food Item via Food Item ID.
 5. Recipient Management: Recipient Table stores recipient information, including eligibility status and family size, linked to User via User ID.
 6. Distribution Event Management: Distribution Events are tracked in the Distribution Event Table along with the date, location, and number of volunteers.
+
 [FoodBank Management System.pdf](https://github.com/GDP-Team01/GDPProject_Team01/files/14429274/FoodBank.Management.System.pdf)
 
 
