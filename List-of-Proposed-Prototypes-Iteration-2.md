@@ -20,8 +20,8 @@
 
 ### 4.Donor Prototype:
 
-- Donor registration and login: Selection of account types for individual, corporate, and food drive organizers.
-- Donation form: Allow various donation options (based on food items types).
+- Donor registration and login: Selection of account types for individual, corporate.
+- Donation form: Allow various donation for different type of food ,based on food types.
 - Donation tracking: Show donors the status and impact of their contributions.
 - Tax receipt generation: Automatically generate and email tax receipts.
 - Communication tools: Send updates and thank-you messages to donors.
@@ -29,18 +29,16 @@
 
 ### 5.Inventory Prototype:
 
-- Centralized inventory database: Stores information about each food item (name, category, quantity, expiration date).
+- Centralized inventory database: Stores information about food tracking.
 - Inventory tracking: Stores information about each food item (name, category, quantity, expiration date).
-- Item search and filtering: Allows users to find specific items based on different criteria.
+- Item search and filtering: Allows users to find specific items based on type of food.
 - Inventory addition and editing: Enables adding new items and updating existing entries.
 - Inventory alerts: Notifies users about low stock levels and upcoming expirations.
-- Reporting tools: Generates various reports on inventory, donations, and distributions.
 
 ### 6.Volunteer Prototype:
 
 - Volunteer registration and profile creation: Allow volunteers to create profiles with personal information, skills, and availability.
 - Opportunity browsing and interest selection: Show available volunteer opportunities and let volunteers express interest.
-- Scheduling tools: Enable volunteers to sign up for specific shifts and tasks.
 - Volunteer communication: Send email or notification updates to volunteers.
 - Task tracking and feedback: Allow volunteers to record their hours and provide feedback on their experience.
 - Volunteer coordinator dashboard: Provide an overview of volunteer activities, assignments, and communications.
