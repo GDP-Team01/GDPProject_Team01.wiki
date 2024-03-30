@@ -1,4 +1,4 @@
-# Problem Statement Draft 02
+# Problem Statement (Draft 2)
 
 ## Food Waste: 
 Inaccurate stock tracking and lack of alerts for low stock or expiring items lead to wasted food, reducing the amount available for distribution. Inefficient food bank operations contribute to wasted resources. Inaccurate stock tracking leads to overlooking near-expiration food that could still be used. Additionally, the absence of alerts for low stock or expiring items hinders proactive efforts to distribute these resources before they spoil. This ultimately reduces the amount of good food available for those who need it most.
