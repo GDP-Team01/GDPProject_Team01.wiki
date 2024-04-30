@@ -14,4 +14,4 @@ In the first iteration we have assigned below tasks to each group member and the
 | Sreeja | Volunteer Management |- Implement volunteer registration form <br> - Develop volunteer entry form for availability and skills   <br> - Test volunteer management system |
 
 ### A concrete plan for demonstrating that every task has been completed.
-
+Once each team member has completed their task individually, we perform peer review to check eachother's work, whether the completed tasks align with our functional requirements and each feature is working efficiently. We then test the features that are implemented in each iteration to check the working and discuss the implemented featues are satisfied with client.
