@@ -1,7 +1,6 @@
 # Iteration Plan: Day 1 Week 1
 ### What tasks from the previous iteration plan did not get completed? 
-Form 
-
+In the first iteration we have assigned below tasks to each group member and they are working on their assigned tasks individually. Tasks that are pending from previous iteration include implementation of the functional requirements like user registration, donation management, inventory management, communication module, analystics and reporting, delivery assignment and volunteer management.
 
 ### An assignment of tasks to each group member
 | Student | Task  | Verification |
