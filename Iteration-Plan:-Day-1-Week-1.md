@@ -5,13 +5,13 @@ In the first iteration we have assigned below tasks to each group member and the
 ### An assignment of tasks to each group member
 | Student | Task  | Verification |
 | --- | --- | --- |
-| Sahithi Yamasani | User Registration  | - Implement user registration form <br> - Verify registration data validation <br> - Ensure passwords are securely hashed and stored <br> - Test user registration process |
-| Amit | Communication Module | - Implement communication module for sending notifications or alerts <br> - Test sending and receiving messages <br> - Verify message delivery and receipt |
-| Rajesh | Donation Management | - Implement donation entry form <br> - Ensure proper validation of donation data <br> - Implement automatic generation of donation receipts <br> - Test donation management system |
-| Rahan | Inventory Management | - Implement inventory management system with centralized database <br> - Test inventory management system |
-| Varshnini | Analytics and Reporting | - Develop reporting features to generate reports on donation and inventory data <br> - Implement analytics to analyze donation trends, inventory turnover, etc. <br> - Test reporting and analytics functionality |
-| Vamshi | Delivery Assignment | - Develop delivery assignment module for assigning and tracking deliveries <br> - Ensure proper assignment of deliveries to volunteers or drivers <br> - Test delivery assignment process|
-| Sreeja | Volunteer Management |- Implement volunteer registration form <br> - Develop volunteer entry form for availability and skills   <br> - Test volunteer management system |
+| Sahithi Yamasani | Implement user registration form  | Successful Implementation user registration form and user able to enter the correct details  |
+| Amit | Implement communication module for sending notifications or alerts | Able to receive notifications or alerts |
+| Rajesh |  Implement donation entry form | Successful  Implementation donation entry form and donor able to enter the correct details |
+| Rahan | Implement inventory management system with centralized database  | Successful creation of tables and able to hold the data |
+| Varshnini | Develop reporting features to generate reports on donation and inventory data  |  Successful impletation of reporting page and able to see the analytics|
+| Vamshi | Develop delivery assignment module for assigning and tracking deliveries | Able to assign a delivery and track the delivery |
+| Sreeja | Implement volunteer registration form | Successful Implementation volunteer registration form and volunteer able to enter the correct details |
 
 ### A concrete plan for demonstrating that every task has been completed.
 Once each team member has completed their task individually, we perform peer review to check eachother's work, whether the completed tasks align with our functional requirements and each feature is working efficiently. We then test the features that are implemented in each iteration to check the working and discuss the implemented featues are satisfied with client.
