@@ -3,7 +3,7 @@ The following tasks from the previous iteration remain incomplete:
 
 * Implementing a communication module for sending notifications or alerts.
 * Developing reporting features to generate reports on donation and inventory data.
-* Develop of recipient portal to check the available items and be able to add the required items to the cart for checkout.
+* Development of recipient portal to check the available items and be able to add the required items to the cart for checkout.
 
 These tasks are still pending as we are currently researching to ensure their effective implementation. We want to ensure that when we do implement them, they meet our needs and expectations efficiently.
 
@@ -11,7 +11,7 @@ These tasks are still pending as we are currently researching to ensure their ef
 
 * Implementing a communication module for sending notifications or alerts.
 * Developing reporting features to generate reports on donation and inventory data.
-* Develop of recipient portal to check the available items and be able to add the required items to the cart for checkout.
+* Development of recipient portal to check the available items and be able to add the required items to the cart for checkout.
 
 ### An assignment of tasks to each group member
 | Student | Task  | Verification |
