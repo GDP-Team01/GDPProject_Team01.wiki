@@ -20,7 +20,7 @@ These tasks are still pending as we are currently researching to ensure their ef
 | Amit | Implement communication module for sending notifications or alerts | Able to receive notifications or alerts |
 | Rajesh |  Implement validation to donation entry form | Successful implementation of donation entry form and the donor is able to enter the correct details |
 | Rahan | Add seed data to Tables  | Able to store and view data in created tables |
-| Varshnini | Develop reporting features to generate reports on donation and inventory data  |  Successful validation of reporting page and able to see the analytics|
+| Varshini | Develop reporting features to generate reports on donation and inventory data  |  Successful validation of reporting page and able to see the analytics|
 | Vamshi | Develop delivery assignment module for assigning and tracking deliveries | Able to assign a delivery and track the delivery |
 | Sreeja | Implement Validation to volunteer registration form | Successful validation volunteer registration form and volunteer able to enter the correct details |
 ### A concrete plan for demonstrating that every task has been completed.
