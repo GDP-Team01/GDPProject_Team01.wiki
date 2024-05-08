@@ -28,37 +28,39 @@ Below mentioned are the steps to setup a development environment:
 Directions to run the code for testing
 ---
 
-1. Setup Environment: Dart SDK is installed on our system.
-1. Install Dependencies: install Dependencies for Dart.
-1. Clone or Download the Code: the code for the Food Bank Management System written in Dart. we can clone the repository from a version control system like GitHub, or download the code as a ZIP file and extract it to our local machine
-1. Configure Database:
+1.  Setup Environment: Dart SDK is installed on our system.
+1.  Install Dependencies: install Dependencies for Dart.
+1.  Clone or Download the Code: the code for the Food Bank Management System written in Dart. we can clone the repository from a version control system like GitHub, or download the code as a ZIP file and extract it to our local machine
+1.  Configure Database:
 
     Initialize Firebase in Dart application. Typically, this involves calling Firebase.initializeApp() in  main Dart file.
-     
-     **code:**
+    
+    **code:**
       
        import 'package:firebase_core/firebase_core.dart';
 
-       void main() async {
+        void main() async {
         WidgetsFlutterBinding.ensureInitialized();
 
         await Firebase.initializeApp();
 
-       runApp(MyApp());
-}
-
-1. Environment Variables: Check the required code for any environment variables to be set, such as database connection strings, API keys, or other configurations. Set these variables either in our system environment or in a configuration file provided with the code.
-
-1. Run the Application
+        runApp(MyApp());
 
 
-   dart <main_file.dart>
-1. Test the Functionality
+6. Environment Variables: Check the required code for any environment variables to be set, such as database connection strings, API keys, or other configurations. Set these variables either in our system environment or in a configuration file provided with the code.
 
-* Test various functionalities of the Food Bank Management System, such as adding, updating, or deleting food items, managing inventory, user authentication, etc.
-* Verify that data is being properly stored and retrieved from Firebase Firestore.
-1. Debugging and Troubleshooting:
- 
+7.  Run the Application
+
+
+    dart <main_file.dart>
+
+8. Test the Functionality
+
+ * Test various functionalities of the Food Bank Management System, such as adding, updating, or deleting food items, managing inventory, user authentication, etc.
+ * Verify that data is being properly stored and retrieved from Firebase Firestore.
+
+8. Debugging and Troubleshooting:
+  
 * If we encounter any issues, use Firebase Console to monitor database operations and debug any errors that arise.
 * Refer to Dart and Firebase documentation, as well as community forums, for troubleshooting assistance.
 
