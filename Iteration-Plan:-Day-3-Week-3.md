@@ -1,7 +1,7 @@
 ### What tasks from the previous iteration plan did not get completed?  Why did they not get completed?
 The following tasks from the previous iteration remain incomplete:
 
-* Testing the complete project Unit Test, Acceptance testing , Performance testing ,Smoke testing , Functional testing , Integration Testing
+* Testing the complete project using Unit Test, Acceptance testing, Performance testing, Smoke testing, Functional testing, Integration Testing to check the functionality of food bank management system
 
 ### Which tasks from the previous iteration plan will you move to this current plan?
 
