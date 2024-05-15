@@ -5,7 +5,7 @@ The following tasks from the previous iteration remain incomplete:
 
 ### Which tasks from the previous iteration plan will you move to this current plan?
 
-Testing the complete project Unit Test, Acceptance testing , Performance testing ,Smoke testing , Functional testing , Integration Testing
+Testing the complete project Unit Test, System testing, Acceptance testing, Integration Testing, Performance testing, Functional testing, Smoke testing 
 
 ### An assignment of tasks to each group member
 | Student | Task  | Verification |
