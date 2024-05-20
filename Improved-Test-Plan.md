@@ -46,7 +46,7 @@ Attempt login with invalid username.
 
 2.Verify error message is displayed for failed product searches.
 
-3.Order Management:
+**3.Order Management:**
 
 **General Working Cases:**
 
@@ -66,7 +66,7 @@ Attempt login with invalid username.
 
 2.Verify error message is displayed for failed order placement.
 
-4.Customer Experience:
+**4.Customer Experience:**
 
 **General Working Cases:**
 
