@@ -16,6 +16,7 @@ If the user fails to fill in all the fields of the Register Page He/She Cannot r
 
 ![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/b2c6ba67-bd9b-4956-bfe9-88051bea9696)
 
+
 ### Successful Registration:
 
 When the user Successfully fills the Register page the User is Redirected to the below Screen with success page.
@@ -27,9 +28,6 @@ When the user Successfully fills the Register page the User is Redirected to the
 After successfully registering, the user will receive an authentication email. Only after verifying their email will the user be able to log in.
 
 ![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/d5a9a80b-b962-481e-b15a-8ba93cf3fde3)
-
-
-
 
 ### Login Page:
 
@@ -114,6 +112,14 @@ Admin will be able to chat with Volunteer , Donor, Recipient.
 
 ![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/c79217cd-973c-4eac-aa47-ec6ba446f382)
 
+Admin will be able to View the inventory and food to the inventory by clicking on send donation request.
+
+![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/05546a25-e950-421a-9882-e3f1f70f0f6c)
+
+Admin will be able view the warnings.
+
+![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/a87672f7-7010-41af-a2c5-feda63d8636c)
+
 Admin will be able to update their details.
 Click on My Profile
 
@@ -127,7 +133,54 @@ Success message
 
 ![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/e0ac063f-2da6-4b23-8ac3-97e5d1ba32b1)
 
+### Donor Profile
 
+Below is the Donor Home page
+
+![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/55e27f76-2ecd-419a-a5a0-ae92034c26d3)
+
+Donor will be able to send Donation , by clicking on send Donation request button, he will be redirection to donation page.
+
+![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/371234b0-9758-4ce9-bcd9-0e8af73d5cc0)
+
+![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/bdf3a6e2-0199-4d62-904f-b80c4363db87)
+
+Once donors saves the request, admin will be notified by donor request and admin will add the donation to the inventory.
+
+![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/f558774d-bb83-4a1c-ab6c-2ef22dd41b0e)
+
+### Recipient Profile
+
+Below is the Recipient Home page
+
+![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/f5816dc2-2dc2-42c2-9a35-a307498720d3)
+
+Recipient will be able to send request for Food and click on Get Items from Inventory to add items to cart and add the location.
+
+![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/a49ce70b-505f-45f7-9672-a68fc3cea0cf)
+
+### Volunteer Profile
+
+Volunteer will be able to set his available time.
+
+![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/28e78e0d-fc1a-4238-9186-6ddcddd39034)
+
+Success message once he sets the available time
+
+![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/2b5fe828-0d8d-43c9-a981-b479a84e3db5)
+
+
+Once admins assigns the request , he will be able to view the request.
+
+![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/46b252c3-5e53-4b8e-8b5e-9f32b89b4f21)
+
+Once delivered the food , he will be able to update the status to delivered
+
+![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/bacde484-12ba-43f1-bde0-9c4b33e58703)
+
+Status updated to Delivered.
+
+![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/49017be1-ace0-4a60-8833-2d1b980ae5f8)
 
 
 
