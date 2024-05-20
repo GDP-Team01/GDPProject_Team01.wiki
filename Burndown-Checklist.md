@@ -29,8 +29,8 @@ Users namely admin, donor, recipient and volunteer shall be able to login into t
 **Test case 6:** https://github.com/GDP-Team01/GDPProject_Team01/commit/a2c382a0f087f011d582d51af2a73e428d88212f#diff-875eeef557f114f2bee7f60920ae801b7a36f7760dfa891c297ff3d98e54caac
 
 ## **Completed(Has tests but needs more tests or fixes)**
-Real-Time Location Tracking
-Delivery Assignment
+* Real-Time Location Tracking
+* Delivery Assignment
 
 ## **Completed(Untestable)**
 We don't have any untestable functional requirements.
