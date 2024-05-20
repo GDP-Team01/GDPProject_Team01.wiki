@@ -69,6 +69,64 @@ And the Success Message as shown below.
 
 ![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/af1dd90c-f769-41f5-9f24-3db8c4d2c834)
 
+### Admin Dashboard
+
+Below is the Admin Homepage.
+Admin will be able to see count of Different types of Users and monthly progress report and Donation Summary.
+
+![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/47c8dfb3-3aa0-4acc-96cf-313b0c74596b)
+
+List of all Users with their details and able to remove unauthorized users and perform different actions
+
+![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/3170fe3a-b515-49ad-a5d5-a82f0fe88cb9)
+
+When a Donor donates food, the Admin receives the request. The Admin can then add the donated food to the inventory. For example, if a Donor donates 5 apples, the inventory count of apples will increase after the Admin accepts the request. The screenshot below shows the apple count in the inventory before and after the Admin accepts the donation request.
+
+![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/46521df1-d378-4b94-877f-b375a61c843c)
+
+Inventory Count before accepting
+
+![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/b79166ed-a5b5-4998-a581-62f8237f0e11)
+
+After accepting the request
+
+![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/c91f17df-fefd-4e2f-b31b-4889685b3ae6)
+
+![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/ccea7db6-ea28-4b2a-8278-30cd26eb305e)
+
+![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/702e2356-105a-4110-8a3d-fc19362f7d9c)
+
+When Recipient request the Food, Admin will be able to assign the delivery request to Volunteer.
+
+![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/526b56ca-def2-4c06-8f2d-5f4afcf24c03)
+
+Admin will be able to see volunteers in nearby locations and assign the Delivery
+
+![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/5d4a0399-2a07-4324-8eee-7ea28872a1d7)
+
+![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/b54342b3-3734-4262-8fc7-d8492593675b)
+
+Successful message after assigning the Volunteer
+
+![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/568908bb-f016-4dd9-9096-13374ca4511a)
+
+Admin will be able to chat with Volunteer , Donor, Recipient.
+
+![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/c79217cd-973c-4eac-aa47-ec6ba446f382)
+
+Admin will be able to update their details.
+Click on My Profile
+
+![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/d4c3c7e2-8fd6-43e6-b9e9-7b97122ec352)
+
+Updating the address
+
+![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/8beb7e02-7737-4e3a-a861-cd74a1ace30e)
+
+Success message
+
+![image](https://github.com/GDP-Team01/GDPProject_Team01/assets/71246202/e0ac063f-2da6-4b23-8ac3-97e5d1ba32b1)
+
 
 
 
