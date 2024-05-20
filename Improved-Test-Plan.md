@@ -86,7 +86,7 @@ Attempt login with invalid username.
 
 2.Verify error message is displayed for network communication failures.
 
-5.Additional Features:
+**5.Additional Features:**
 
 **General Working Cases:**
 
