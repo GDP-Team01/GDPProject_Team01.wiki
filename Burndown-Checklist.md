@@ -1,22 +1,28 @@
-### **Functional Requirement 1:**
-### **Functional Requirement 2:**
-### **Functional Requirement 3:**
+### **Functional Requirement 1:** Users namely admin, donor, recipient and volunteer should be able to login into food bank management system using valid credentials.
+
+**Test case 1:** https://github.com/GDP-Team01/GDPProject_Team01/commit/a2c382a0f087f011d582d51af2a73e428d88212f#diff-875eeef557f114f2bee7f60920ae801b7a36f7760dfa891c297ff3d98e54caac
+
+### **Functional Requirement 2:** When users forget password for login authentication, they should be able to reset the password using forgot password button, thereby receiving a password reset link to their respective emails.
+
+**Test case 2:** https://github.com/GDP-Team01/GDPProject_Team01/commit/a2c382a0f087f011d582d51af2a73e428d88212f#diff-875eeef557f114f2bee7f60920ae801b7a36f7760dfa891c297ff3d98e54caac
+
+### **Functional Requirement 3:** The admin of the food bank management system should be able to view reports and analytics by using admin dashboard.
+
+**Test case 3:**
+
 ### **Functional Requirement 4:**
+
+**Test case 4:**
+
 ### **Functional Requirement 5:**
+
+**Test case 5:**
+
 ### **Functional Requirement 6:**
 
-Functional Requirement1: The chatbot should be able to understand and make sense of how users naturally write, whether they're typing messages.
-FunctionalRequirement2: The chatbot shall handle errors, exceptions, and unexpected user inputs, providing clear error messages and suggestions.
-Functional Requirement3: The chatbot should answer the questions related to three categories(Prospective, Current, Alumni) of students.
-Functional Requirement4: The chatbot must recognize user intents to determine the user's purpose or request.
-Functional Requirement5: The chatbot must process and handle user queries, requests, and commands effectively.
-Functional Requirement6: The chatbot must generate contextually relevant and accurate responses to user queries.
-For all the above mentioned functional requirements uses the below mentioned testcase1 and will be able to give the results.
-
-**Test case1:** https://github.com/TrinadhM-dev/GDPProject-02/commit/de92b9980f252cff2865ebcffd60160417557ecb
+**Test case 6:**
 
 **Functional Requirement 7:** The chatbot must store feedback history.
-https://github.com/TrinadhM-dev/GDPProject-02/commit/c6b243eb82d285c045867860d567d55c1fc932e3
 
 Feedback file after successfully providing the feedback.
 https://github.com/TrinadhM-dev/GDPProject-02/commit/bcdf59615c60539bfea3f704ccf4d5caa93cbe6e
